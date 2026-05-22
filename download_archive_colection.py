@@ -299,7 +299,7 @@ if __name__ == "__main__":
     ]
 
     querries = [
-        f'collection:trashpulp',
+        f'creator:"Giovanni Gentile"  mediatype:texts',
         # 'uploader:gisudioastrn@tuta.io',  # Gisudio Astron
         # f'uploader:station58.cebu@archive.org',
         # f'collection:pulpmagazinearchive languageSorter:English mediatype:texts',               # Pulp Magazine Archive [English]    Results Count:  13.744
