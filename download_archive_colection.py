@@ -228,7 +228,7 @@ if __name__ == "__main__":
 
     # https://archive.org/details/pulpmagazinearchive
 
-    item = internetarchive.get_item('Banned_v01n01_1963.Bonanza_DDT_zine')
+    item = internetarchive.get_item('the-merovingian-mythos-and-the-mystery-of-rennes-le-chateau-tracy-r.-twyman-2008')
     for k, v in item.metadata.items():
         print(f"{k}:{v}")
     input("Press Enter to continue...")
@@ -296,10 +296,11 @@ if __name__ == "__main__":
         f'subject:Mundo+Estranho',
         f'uploader:TheKingGB12@gmail.com',
         f'uploader: uploader:contacttheorem@gmail.com',
+        f'creator:"Giovanni Gentile"  mediatype:texts',
     ]
 
     querries = [
-        f'creator:"Giovanni Gentile"  mediatype:texts',
+        f'creator:Tracy R. Twyman',
         # 'uploader:gisudioastrn@tuta.io',  # Gisudio Astron
         # f'uploader:station58.cebu@archive.org',
         # f'collection:pulpmagazinearchive languageSorter:English mediatype:texts',               # Pulp Magazine Archive [English]    Results Count:  13.744
@@ -319,7 +320,8 @@ if __name__ == "__main__":
         querry_name = clear_querry_name(querry)
 
         # file_path = f"D:\\Github\\Archive-Skrapper\\{querry_name}_{start_index}_{end_index}.xlsx"
-        file_path = f"C:\\Users\\ativw\\Desktop\\Projetos\\{querry_name}_{start_index}_{end_index}.xlsx"
+        os.makedirs("skraped", exist_ok=True)
+        file_path = os.path.join("skraped", f"{querry_name}_{start_index}_{end_index}.xlsx")
 
         collection = clear_dataframe(collection)
 
